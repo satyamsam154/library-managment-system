@@ -2,8 +2,10 @@ package com.lms.library_management_system.enums;
 
 
 public enum PaymentStatus {
-    CREATED,
+
+    PENDING,
     SUCCESS,
     FAILED,
     REFUNDED
+
 }
